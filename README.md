@@ -4,7 +4,7 @@
 
 This project is a simple ASP.NET Core Web API built in C#.
 
-It provides an endpoint to retrieve a patient summary using a patient ID.  
+It provides an endpoint to retrieve patient details using a patient ID.  
 The application uses an in-memory data source with sample patient records, so no database setup is required.
 
 ---
@@ -12,10 +12,10 @@ The application uses an in-memory data source with sample patient records, so no
 ## Features
 
 - Retrieve patient details by ID  
-- Returns correct HTTP responses  
+- Returns correct HTTP status codes  
 - Handles missing patients with `404 Not Found`  
-- Clean and easy-to-read structure  
-- No external database required  
+- Clean and maintainable project structure  
+- No database configuration required  
 
 ---
 
@@ -30,28 +30,27 @@ The application uses an in-memory data source with sample patient records, so no
 ## Project Structure
 
 ```text
-PatientSummaryApi
-│── Controllers
-│   └── PatientsController.cs
-│── Data
-│   └── PatientRepository.cs
-│── Models
-│   └── Patient.cs
-│── Program.cs
-│── PatientSummaryApi.csproj
+Controllers/
+Data/
+Models/
+Program.cs
+PatientSummaryApi.csproj
+README.md
+.gitignore
 ```
 
 ---
 
 ## How to Run the Project
 
-### 1. Open terminal in the project folder
+### 1. Clone the repository
 
 ```bash
-cd PatientSummaryApi
+git clone https://github.com/Shameer29/patient-summary-api-main.git
+cd patient-summary-api-main
 ```
 
-### 2. Restore packages
+### 2. Restore dependencies
 
 ```bash
 dotnet restore
@@ -119,10 +118,10 @@ Status Code:
 
 ## Sample Data
 
-The application includes 5 sample patients stored in memory.
+The project contains 5 sample patients stored in memory.
 
 ---
 
 ## Notes
 
-This project was created as a simple demonstration of building a REST API in .NET with clean structure and sensible error handling.
+This project was created as a demonstration of building a REST API in .NET with clean code structure and sensible error handling.
